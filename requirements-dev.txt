@@ -1,0 +1,2 @@
+-r setuguard_app/backend/requirements.txt
+pytest

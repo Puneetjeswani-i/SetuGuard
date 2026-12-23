@@ -55,6 +55,7 @@ Everything is wired into one Flask backend and a web dashboard.
 | `demo/` | Demo runbook and fixtures |
 | `data/` | Dataset feature descriptions |
 | `docs/` | Evidence snapshots |
+| `tests/` | Automated test suite (pytest) |
 
 ## API
 
@@ -93,6 +94,15 @@ ollama pull nomic-embed-text
 ```
 
 Without Ollama, the app still returns the same verdicts. Only the narrative text is left out.
+
+## Tests
+
+```bash
+pip install -r requirements-dev.txt
+pytest
+```
+
+The suite needs no APKs, no `DataSet.csv` and no Ollama. It replays the real extractor output saved in `demo/` through the live scoring, YARA and bridge code. Androguard parsing of a real APK is not covered. GitHub Actions runs the same suite on every push and pull request (`.github/workflows/tests.yml`).
 
 ## Tech stack
 
