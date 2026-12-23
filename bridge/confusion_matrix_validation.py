@@ -19,11 +19,17 @@ Usage:
 
 import json
 import random
+from pathlib import Path
+
 from sklearn.metrics import confusion_matrix
 
 from matcher import extract_ioc_from_ps1, match_account_to_apk, load_ps2_accounts
 
 SCRIPT_VERSION = "v2 (post code-review: real matcher call, independent ground truth, C2 TPs, edge cases)"
+
+# Resolved from this file, not the working directory, so the script runs from anywhere.
+FIXTURE_PATH = Path(__file__).resolve().parent / "test_fixtures_ps2_sample.json"
+OUTPUT_PATH = Path(__file__).resolve().parent / "fix1_confusion_matrix_results.json"
 
 RANDOM_SEED = 42
 N_TRUE_POSITIVE_CERT = 6
@@ -237,7 +243,7 @@ if __name__ == "__main__":
     print(f"Script version: {SCRIPT_VERSION}")
 
     print("Loading real PS2 accounts...")
-    real_accounts = load_ps2_accounts("test_fixtures_ps2_sample.json")
+    real_accounts = load_ps2_accounts(FIXTURE_PATH)
     print(f"Loaded {len(real_accounts)} real accounts.")
 
     print("\nExtracting IOC from reference APK...")
@@ -265,7 +271,6 @@ if __name__ == "__main__":
         "scores": scores,
         "results": results,
     }
-    output_path = "fix1_confusion_matrix_results.json"
-    with open(output_path, "w") as f:
+    with open(OUTPUT_PATH, "w") as f:
         json.dump(output, f, indent=2)
-    print(f"\nSaved full results to {output_path}")
+    print(f"\nSaved full results to {OUTPUT_PATH}")
