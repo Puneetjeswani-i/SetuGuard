@@ -20,6 +20,7 @@ into a one-sided-normalization bug.
 """
 
 import json
+from pathlib import Path
 from urllib.parse import urlparse
 
 
@@ -218,7 +219,7 @@ if __name__ == "__main__":
     apk_ioc = extract_ioc_from_ps1(real_ps1_output)
     print("Extracted (REAL) PS1 IOC:", apk_ioc)
 
-    accounts = load_ps2_accounts("test_fixtures_ps2_sample.json")
+    accounts = load_ps2_accounts(Path(__file__).resolve().parent / "test_fixtures_ps2_sample.json")
     print(f"Testing matcher against {len(accounts)} real accounts...")
 
     linked_count = 0
