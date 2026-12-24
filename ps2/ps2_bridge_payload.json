@@ -9201,7 +9201,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F531 <= 0.3475",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -11049,7 +11049,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F531 <= 0.485",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -24843,7 +24843,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F531 <= 0.505",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -31872,7 +31872,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F531 <= 0.3175",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -39528,7 +39528,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F531 <= 0.4325",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -43587,7 +43587,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F531 <= 0.3675",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -48834,7 +48834,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F3887 <= 0.0 AND F2956 <= 0.0",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -59031,7 +59031,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F3894 <= 7.5 AND F3887 <= 0.0",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -64179,7 +64179,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F531 <= 0.385 AND F2956 <= 0.0",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -72330,7 +72330,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F531 <= 0.44",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -82956,7 +82956,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F3894 <= 6.75 AND F531 <= 0.28",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -141531,7 +141531,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F2956 <= 0.0 AND F115 <= 0.235",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -146052,7 +146052,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F115 <= 0.1775",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -146448,7 +146448,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F115 <= 0.25",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -149946,7 +149946,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F3894 <= 8.25",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -156777,7 +156777,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F115 <= 0.25",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -198126,7 +198126,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F2956 <= 0.0 AND F531 <= 0.3275",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -201591,7 +201591,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F531 <= 0.4475 AND F2956 <= 0.0",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -238650,7 +238650,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F115 <= 0.25 AND F3894 <= 6.25",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -262575,7 +262575,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F115 <= 0.2075 AND F527 <= 0.0",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -293430,7 +293430,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F115 <= 0.2325 AND F3043 <= 0.0",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -297126,7 +297126,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F115 <= 0.25 AND F3894 <= 7.25",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -297225,7 +297225,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F115 <= 0.25 AND F3894 <= 7.25",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -297423,7 +297423,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F531 <= 0.445 AND F2956 <= 0.0",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -297522,7 +297522,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F3894 <= 7.75 AND F115 <= 0.25",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -297588,7 +297588,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F531 <= 0.365 AND F3894 <= 7.5 AND F2956 <= 5.5",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -297951,7 +297951,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F115 <= 0.25 AND F3894 <= 7.0",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -298116,7 +298116,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F115 <= 0.25 AND F3894 <= 5.75",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -298215,7 +298215,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F115 <= 0.25 AND F527 <= 0.0 AND F3894 <= 8.0",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -298281,7 +298281,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F115 <= 0.25 AND F3836 <= 0.0 AND F3894 <= 5.25",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -298347,7 +298347,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F527 <= 0.0 AND F3043 <= 0.0 AND F115 <= 0.205",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -298380,7 +298380,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F115 <= 0.19 AND F531 <= 0.275",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -298710,7 +298710,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F115 <= 0.25 AND F3894 <= 0.0",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -298743,7 +298743,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F531 <= 0.4625 AND F2956 <= 5.5",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -299040,7 +299040,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F2956 <= 6.25 AND F115 <= 0.25",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -299073,7 +299073,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F115 <= 0.25 AND F3894 <= 0.0",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -299139,7 +299139,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F115 <= 0.2425 AND F2956 <= 0.0",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -299370,7 +299370,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F531 <= 0.3275 AND F2956 <= 4.25 AND F3894 <= 6.5",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -299436,7 +299436,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F115 <= 0.25 AND F3894 <= 0.0",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -299502,7 +299502,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F115 <= 0.25 AND F3887 <= 0.0",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"
@@ -299634,7 +299634,7 @@
           "driver_value": "+0.18"
         }
       ],
-      "counterfactual": "F115 <= 0.25 AND F527 <= 0.0 AND F3836 <= 0.0",
+      "counterfactual": "not published",
       "regulatory_refs": [
         "I4C-2026-ALERT",
         "NPCI-MULE-FEED"

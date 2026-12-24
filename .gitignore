@@ -98,6 +98,7 @@ node_modules/
 !data/Description.xlsx
 *.crdownload
 baseline_predictions.csv
+counterfactual_explanations.json
 
 # personal Q&A prep, not project artifacts — must never be committed
 STUDY_GUIDE.md
